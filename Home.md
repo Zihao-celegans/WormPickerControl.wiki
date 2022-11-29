@@ -1,6 +1,6 @@
 # WormPickerControl V1.0 Instructions
 
-## How to run WormPickerControl
+## 1. How to run WormPickerControl
 
 ### Step 1. Clone the WormPickerControl repository to your local repository
 
@@ -11,7 +11,7 @@
 ### Step 4. Run the script WormPickerPythonScript.py and WormPicker would be able to implement specific tasks
 
 
-## Example scripts for the common C. elegans procedures reported in the literature: https://doi.org/10.1101/2022.11.18.517134
+## 2. Example scripts for the common C. elegans procedures reported in the literature: https://doi.org/10.1101/2022.11.18.517134
 Adapted from WormPickerPythonWrapper/WormPickerPythonScript.py
 
 ```python
