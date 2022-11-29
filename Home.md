@@ -1,6 +1,6 @@
 # About WormPickerControl V1.0
 
-WormPickerControl is control system software for WormPicker, a robotic system for automated C. elegans manipulation and analysis, developed and maintained by Fang-Yen Lab.
+WormPickerControl is control system software for WormPicker, a robotic system for automated *C. elegans* manipulation and analysis, developed and maintained by Fang-Yen Lab.
     
 Descriptions of WormPicker can be found at:
     https://www.biorxiv.org/content/10.1101/2022.11.18.517134v1
