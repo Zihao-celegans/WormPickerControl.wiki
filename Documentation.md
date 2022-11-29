@@ -1,5 +1,17 @@
-# Low-level scripts
+#Repository Structure
+## [WormPicker](https://github.com/Zihao-celegans/WormPickerControl/WormPicker)
+Contains C++ source code for controlling WormPicker hardware for task implementation
 
-# Mid-level scripts
+## [WormPickerPythonWrapper](https://github.com/Zihao-celegans/WormPickerControl/WormPickerPythonWrapper)
+Contains Python source code for running the WormPickerControl API, through which C++ source code in WormPicker can be called
 
-# High-level scripts
+## [ActivityAnalyzer](https://github.com/Zihao-celegans/WormPickerControl/ActivityAnalyzer)
+Contains Python source code for image analysis, majority of which adopts machine learning
+
+
+# WormPickerLib
+## Low-level scripts
+
+## Mid-level scripts
+
+## High-level scripts
