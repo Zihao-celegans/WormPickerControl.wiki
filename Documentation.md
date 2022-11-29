@@ -1,4 +1,4 @@
-#Repository Structure
+# Repository Structure
 ## [WormPicker](https://github.com/Zihao-celegans/WormPickerControl/WormPicker)
 Contains C++ source code for controlling WormPicker hardware for task implementation
 
