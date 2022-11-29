@@ -1,12 +1,15 @@
-# WormPickerControl V1.0 Instructions
+# WormPickerControl V1.0
 
-## How to run WormPickerControl
+WormPickerControl is control system software for WormPicker, an robotic system for automated C. elegans manipulation and analysis, developed and maintained by Fang-Yen Lab.
 
-### Step 1. Clone the WormPickerControl repository to your local repository
-
-### Step 2. Edit Config files to fit your local computer
-
-### Step 3. Write your custom scripts in WormPickerPythonScript.py
-
-### Step 4. Run the script WormPickerPythonScript.py and WormPicker would be able to implement specific tasks
+Documentation and instructions can be found in:
+    "Documentation.md" and "Instruction.md"
+    
+Descriptions of WormPicker can be found at:
+    https://www.biorxiv.org/content/10.1101/2022.11.18.517134v1
+    
+WormPickerControl is hosted on Github, the repository can be viewed and cloned at:
+    https://github.com/Zihao-celegans/WormPickerControl
+   
+Improvements and updates will be released on a regular basis, please contact cfangyen@gmail.com if you have any questions or if you would like to contribute.
 
