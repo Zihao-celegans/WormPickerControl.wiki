@@ -10,6 +10,8 @@ Contains Python source code for image analysis, majority of which adopts machine
 
 
 # WormPickerLib
+A library of scripts for performing specific *C. elegans* procedures, simple to complex.
+
 ## Low-level scripts
 
 ## Mid-level scripts
