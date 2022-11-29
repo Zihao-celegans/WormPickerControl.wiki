@@ -11,6 +11,7 @@ def main():
     # Launch WormPicker to run in background and setup connection
     WP = WormPicker.WormPicker()
     WP.LaunchAndConnect()
+
     ###### SCRIPT ACTIONS START HERE ######
         
 ```
@@ -115,6 +116,7 @@ def main():
 ```
 
 ```python
+
     ###### SCRIPT ACTIONS END HERE ######
     # Exit the python script
     WP.Exit()
