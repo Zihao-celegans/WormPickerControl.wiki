@@ -1,6 +1,6 @@
 # WormPickerControl V1.0 Instructions
 
-## 1. How to run WormPickerControl
+## How to run WormPickerControl
 
 ### Step 1. Clone the WormPickerControl repository to your local repository
 
