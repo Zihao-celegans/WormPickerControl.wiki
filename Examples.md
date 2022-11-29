@@ -1,4 +1,4 @@
-## Example scripts for the common C. elegans procedures described in the literature https://doi.org/10.1101/2022.11.18.517134
+## Example scripts for the common C. elegans procedures described in the [literature](https://doi.org/10.1101/2022.11.18.517134)
 Adapted from WormPickerPythonWrapper/WormPickerPythonScript.py
 
 ```python
