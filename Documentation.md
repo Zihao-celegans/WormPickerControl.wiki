@@ -86,6 +86,19 @@ Move the gantry/camera above a plate at a specified row and column
 |focus        |           bool                      |  True: Perform laser autofocus after moving (Typically used here if moving to destination plate to drop a worm) <br /> False: Do not perform laser autofocus
 |success      |            bool                     |   True: successful execution <br /> False: error occured or execution failed
 
+### Phenotype
+```python
+success = WormPicker.Phenotype(sex_type = 0, gfp_type = 0, rfp_type = 0, morph_type = 0, 
+                               desired_stage = 0, num_gfp_spots = 1, num_rfp_spots = 1)
+```
+Attempt to phenotype any worms in the high mag image and check them against the desired phenotype.
+| Parameters | Type | Description |
+| ----------- | ----------- | ----------- |
+|sex_type     |           int             |            Type of sex wanted
+                                                            - 0: No sex phenotyping i.e. whatever sex is fine
+                                                            - 1: Herm. is wanted
+                                                            - 2: Male is wanted
+
 ## Mid-level scripts
 
 ## High-level scripts
