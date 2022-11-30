@@ -59,6 +59,19 @@ Attempt to find and center a worm with the desired phenotype. Move to a random o
 |set_pick_to_start      | bool                      | True: Immediately position the pick to the start position once we've found a worm <br /> False: otherwise
 |success                | bool                      | True: successful execution <br /> False: error occurred or execution failed
 
+### HeatPick
+```python
+success = WormPicker.HeatPick(self, heat_time = 2, cool_time = 0.2)
+```
+Perform sterilization to pick by sending an electric current
+| Parameters | Type | Description |
+| ----------- | ----------- | ----------- |
+|heat_time    |           int      | Heating time (second)
+|cool_time    |           float    | Waiting time for cooling (second)
+|Success      |            bool    |True: successful execution <br /> False: error occurred or execution failed
+
+
+
 
 ## Mid-level scripts
 
