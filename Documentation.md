@@ -13,8 +13,8 @@ Contains Python source code for image analysis, majority of which adopts machine
 ## Low-level scripts
 
 ### AutoFocus
-'''python
-**success = WormPicker.AutoFocus()**
+'''Python
+success = WormPicker.AutoFocus()
 '''
 Perform autofocusing on a plate (assuming the gantry is right above the spot the user want to focus onto)
 | Parameters | Type | Description |
