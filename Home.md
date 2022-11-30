@@ -18,10 +18,12 @@ WormPickerControl is hosted on Github, the repository can be viewed and cloned a
 Improvements and updates will be released on a regular basis, please contact cfangyen@gmail.com if you have any questions or if you would like to contribute.
 
 # WormPickerLib
-We developed a library of source scripts, WormPickerLib, in the C++ backend of WormPickerControl, executing each of which enables WormPicker to perform a specific task ranging from simple to complex. The user has full access to WormPickerLib through the WormPickerControl API. The user has flexibility to combine a set of scripts from WormPickerLib for generating custom protocols.
+We developed a library of source scripts, WormPickerLib, in the C++ backend of [WormPickerControl](https://github.com/Zihao-celegans/WormPickerControl/wiki#wormpickercontrol), executing each of which enables WormPicker to perform a specific task ranging from simple to complex. The user has access to WormPickerLib through the WormPickerControl API. The user has the flexibility to combine a set of scripts from WormPickerLib for generating custom protocols.
 
 WormPickerLib contains scripts categorized into [low-](https://github.com/Zihao-celegans/WormPickerControl/wiki/Documentation#low-level-scripts), [mid-](https://github.com/Zihao-celegans/WormPickerControl/wiki/Documentation#mid-level-scripts), and [high-level](https://github.com/Zihao-celegans/WormPickerControl/wiki/Documentation#high-level-scripts) scripts.
 
 The low-level scripts enable the system to execute individual basic actions, such as sterilizing the pick, finding a worm with some desired phenotypes, picking, and putting down the worm. The mid-level scripts are composed of multiple low-level scripts chained in series, for example, picking multiple animals with some desired phenotypes from a source to a destination. The high-level scripts are one iteration above the mid-level scripts, enabling the system to carry out complete *C. elegans* genetic procedures. The high-level scripts consist of a group of mid-level scripts arranged in a timed and conditional manner.
 
 Details of WormPickerLib can be found in [Documentation](https://github.com/Zihao-celegans/WormPickerControl/wiki/Documentation#wormpickerlib).
+
+Example scripts for common *C. elegans* procedures described in the [literature](https://doi.org/10.1101/2022.11.18.517134) can be found in [Examples]()
