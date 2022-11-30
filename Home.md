@@ -27,3 +27,6 @@ The low-level scripts enable the system to execute individual basic actions, suc
 Details of WormPickerLib can be found in [Documentation](https://github.com/Zihao-celegans/WormPickerControl/wiki/Documentation#wormpickerlib).
 
 Example scripts for common *C. elegans* procedures described in the [literature](https://doi.org/10.1101/2022.11.18.517134) can be found in [Examples](https://github.com/Zihao-celegans/WormPickerControl/wiki/Examples).
+
+# Acknowledgements
+In 2018, Chris Fang-Yen and Anthony Fouad brought up the idea of building a robot to help people in *C. elegans* lab to pick worms and built the 1^st-generation prototype. 
