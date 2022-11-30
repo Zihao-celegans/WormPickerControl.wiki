@@ -6,28 +6,58 @@ Contains C++ source code for controlling WormPicker hardware for task implementa
 Contains Python source code for running the WormPickerControl API, through which C++ source code in WormPicker can be called
 
 ## [ActivityAnalyzer](https://github.com/Zihao-celegans/WormPickerControl/tree/main/ActivityAnalyzer)
-Contains Python source code for image analysis, majority of which adopts machine learning
+Contains Python source code for image analysis, the majority of which adopts machine learning
 
 
 # WormPickerLib
 ## Low-level scripts
 
 ### AutoFocus
-'''Python
+```python
 success = WormPicker.AutoFocus()
-'''
-Perform autofocusing on a plate (assuming the gantry is right above the spot the user want to focus onto)
+```
+Perform autofocusing on a plate (assuming the gantry is right above the spot the user wants to focus onto)
 | Parameters | Type | Description |
 | ----------- | ----------- | ----------- |
 | success | bool |True: successful execution <br /> False: error occured or execution failed|
 
+
 ### CalibOx
-'''python
-**success = WormPicker.CalibOx(movement = 2, show_img = False)**
-'''
+```python
+success = WormPicker.CalibOx(movement = 2, show_img = False)
+```
 Measure how many pixel-shift in the low-mag image corresponding to one unit movement in OxCNC. The pixel-shift is assayed by template matching operation performed on images before and after OxCNC movement. Note: This script action assumes there has been a clear definite pattern, e.g. a micrometer calibration slide with clean white background, in the center of camera FOV already.
+| Parameters | Type | Description |
+| ----------- | ----------- | ----------- |
+| movement  | float |  OxCNC movement (in mm) for measuring pixel-shift |
+| show_img | bool | True: show intermediate result images while computing the pixel shift <br /> False: do not show any image|
+| success | bool |True: successful execution <br /> False: error occurred or execution failed|
 
+### CalibPick
+```python
+success = WormPicker.CalibPick(start_pos1, start_pos2, start_pos3, range = 30, step_sz = 2)
+```
+Calibrate the pick position in the FOV of the machine vision camera. Mapping the pick tip position with the coordinates of servo motors, while the pick is raster scanning in the FOV.
+| Parameters | Type | Description |
+| ----------- | ----------- | ----------- |
+|start_pos1    |          int                    |   start position of servo 1, corresponding to the right upper corner
+|start_pos2    |         int                     |   start position of servo 2, corresponding to the right upper corner
+|start_pos3    |        int                      |   start position of servo 3, corresponding to the right upper corner 
+|range         |          int                    |    range of servo movement for calibration
+|step_sz       |          int                    |     step size of incremental movement for pick raster scanning
+|success       |bool                             | True: successful execution <br /> False: error occurred or execution failed
 
+### CenterWorm
+```python
+success = WormPicker.CenterWorm(idx_plate, pickable_only = True, set_pick_to_start = False)
+```
+Attempt to find and center a worm with the desired phenotype. Move to a random offset within the plate, find all worms, center the one closest to the high-mag FOV, and check if it's a matching phenotype. Repeat the process until we find a match (or give up after multiple tries).
+| Parameters | Type | Description |
+| ----------- | ----------- | ----------- |
+|idx_plate              |PlateIndex object          | (row and col) of the plate on which the user will center the worm
+|pickable_only          | bool                      | True: Only center to worms within the pickable region of the plate <br /> False: otherwise
+|set_pick_to_start      | bool                      | True: Immediately position the pick to the start position once we've found a worm <br /> False: otherwise
+|success                | bool                      | True: successful execution <br /> False: error occurred or execution failed
 
 
 ## Mid-level scripts
