@@ -99,7 +99,9 @@ Attempt to phenotype any worms in the high mag image and check them against the 
 |rfp_type     |           int             |           Type of RFP wanted <br /> - 0: No RFP phenotyping <br /> - 1: RFP worm is wanted <br /> - 2: non-RFP worm is wanted
 |morph_type   |           int             |           Type of morphology wanted <br /> - 0: No morphology phenotyping <br /> - 1: "Normal" worm wanted <br /> - 2: Dumpy worm wanted
 |desired_stage |          int             |           Developmental stage wanted <br /> - 0: No staging required <br /> - 1: Adult <br /> - 2: L4 <br /> - 3: L3 <br /> - 4: L2 <br /> - 5: L1
-
+|num_gfp_spots |          int             |           Number of GFP spots expected on a single worm (only needed if searching for GFP worms)|
+|num_rfp_spots |          int             |           Number of RFP spots expected on a single worm (only needed if searching for RFP worms)|
+|success       |           bool           |             True: successful execution <br /> False: error occurred or execution failed
                                                           
 
 ## Mid-level scripts
