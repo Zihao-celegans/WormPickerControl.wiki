@@ -15,8 +15,6 @@ WormPickerControl is written in Python for the frontend and C++ for the backend.
 
 WormPickerControl is hosted on Github, the repository can be viewed and cloned at https://github.com/Zihao-celegans/WormPickerControl. See [Quick Start](https://github.com/Zihao-celegans/WormPickerControl/wiki/Quick-Start) to run WormPickerControl on your computer.
 
-Improvements and updates will be released on a regular basis, please contact cfangyen@gmail.com if you have any questions or if you would like to contribute.
-
 # WormPickerLib
 We developed a library of source scripts, WormPickerLib, in the C++ backend of [WormPickerControl](https://github.com/Zihao-celegans/WormPickerControl/wiki#wormpickercontrol), executing each of which enables WormPicker to perform a specific task ranging from simple to complex. The user has access to WormPickerLib through the WormPickerControl API. The user has the flexibility to combine a set of scripts from WormPickerLib for generating custom protocols.
 
