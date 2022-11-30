@@ -94,10 +94,9 @@ success = WormPicker.Phenotype(sex_type = 0, gfp_type = 0, rfp_type = 0, morph_t
 Attempt to phenotype any worms in the high mag image and check them against the desired phenotype.
 | Parameters | Type | Description |
 | ----------- | ----------- | ----------- |
-|sex_type     |           int             |            Type of sex wanted
-                                                            - 0: No sex phenotyping i.e. whatever sex is fine
-                                                            - 1: Herm. is wanted
-                                                            - 2: Male is wanted
+|sex_type     |           int             |            Type of sex wanted <br /> - 0: No sex phenotyping i.e. whatever sex is fine <br /> - 1: Hermaphrodite is wanted <br /> - 2: Male is wanted
+|gfp_type     |           int             |            Type of GFP wanted <br /> - 0: No GFP phenotyping <br /> - 1: GFP worm is wanted <br /> - 2: non-GFP worm is wanted
+|rfp_type     |           int             |           Type of RFP wanted <br /> - 0: No RFP phenotyping <br /> - 1: RFP worm is wanted <br /> - 2: non-RFP worm is wanted
 
 ## Mid-level scripts
 
