@@ -13,8 +13,8 @@ In order for WormPicker to be useful for practical laboratory work, the basic el
 
 WormPickerControl is written in Python for the frontend and C++ for the backend. The frontend is an Application Programming Interface (API), enabling the user to write scripts for specifying tasks to be performed by WormPicker. The API initiates resources, generates scripts, manages a set of scripts, and sends the script commands to the C++ backend. The C++ backend is responsible for coordinating the system to execute specific tasks, e.g. image acquisition, image processing, hardware control etc.
 
-WormPickerControl is hosted on Github, the repository can be viewed and cloned at https://github.com/Zihao-celegans/WormPickerControl.
-   
+WormPickerControl is hosted on Github, the repository can be viewed and cloned at https://github.com/Zihao-celegans/WormPickerControl. See [Quick Start](https://github.com/Zihao-celegans/WormPickerControl/wiki/Quick-Start) for running WormPickerControl on your computer.
+
 Improvements and updates will be released on a regular basis, please contact cfangyen@gmail.com if you have any questions or if you would like to contribute.
 
 # WormPickerLib
