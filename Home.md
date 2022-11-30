@@ -29,4 +29,6 @@ Details of WormPickerLib can be found in [Documentation](https://github.com/Ziha
 Example scripts for common *C. elegans* procedures described in the [literature](https://doi.org/10.1101/2022.11.18.517134) can be found in [Examples](https://github.com/Zihao-celegans/WormPickerControl/wiki/Examples).
 
 # Acknowledgements
-In 2018, Chris Fang-Yen and Anthony Fouad brought up the idea of building a robot to help people in *C. elegans* lab to pick worms and built the 1^st-generation prototype. 
+In 2018, Christopher Fang-Yen (C.F.-Y.) and Anthony D. Fouad (A.D.F.) brought up the idea of building a robot to help people in *C. elegans* lab to pick worms and built the first-generation WormPicker prototype. Zihao Li (Z.L.) joined the Fang-Yen Lab in 2019 and started building the second-generation WormPicker together with A.D.F., Peter D. Bowlin (P.D.B.), and Yuying Fan (Y.F.), until the summer of 2021. Since then, Z.L. has been working with Y.F., 
+Siming He (S.H.) and Meng-Chuan Chang (M.-C.C.) for applying WormPicker to perform genetic experiments, during which the system has been optimized and equipped with new features.
+
