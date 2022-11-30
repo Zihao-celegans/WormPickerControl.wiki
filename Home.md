@@ -24,4 +24,4 @@ WormPickerLib contains scripts categorized into low-, mid-, and high-level scrip
 
 The low-level scripts enable the system to execute individual basic actions, such as sterilizing the pick, finding a worm with some desired phenotypes, picking, and putting down the worm. The mid-level scripts are composed of multiple low-level scripts chained in series, for example, picking multiple animals with some desired phenotypes from a source to a destination. The high-level scripts are one iteration above the mid-level scripts, enabling the system to carry out complete *C. elegans* genetic procedures. The high-level scripts consist of a group of mid-level scripts arranged in a timed and conditional manner.
 
-Details of WormPickerLib can be found in [Documentation]().
+Details of WormPickerLib can be found in [Documentation](https://github.com/Zihao-celegans/WormPickerControl/wiki/Documentation#wormpickerlib).
