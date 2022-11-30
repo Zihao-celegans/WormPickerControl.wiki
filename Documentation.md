@@ -70,8 +70,21 @@ Perform sterilization to pick by sending an electric current
 |cool_time    |           float    | Waiting time for cooling (second)
 |Success      |            bool    |True: successful execution <br /> False: error occurred or execution failed
 
-
-
+### MoveToPlate
+```python
+success = MoveToPlate(idx_plate, directly = True, steril = False, rand_offset = False, pick_out_FOV = False, manage_lid = False, focus = False)
+```
+Move the gantry/camera above a plate at a specified row and column
+| Parameters | Type | Description |
+| ----------- | ----------- | ----------- |
+|idx_plate    |           PlateIndex object         |  (row and col) of the plate the user wants to move to
+|directly     |           bool                      |  True: Go directly to plate <br />  False: Go to with raise; 
+|steril       |           bool                      |  True: Sterilize during motion <br /> False: move without sterilizing the pick
+|rand_offset  |           bool                      |  True: Add random offset <br /> False: Do not add a random offset
+|pick_out_FOV |           bool                      |  True: Move the pick out of view of the camera (we typically only care about this if we're moving to the source plate) <br /> False: Do not move the pick out of view of the camera
+|manage_lid   |           bool                      |  True: Manage lids when moving to the plate <br /> False: move to plate without managing lids
+|focus        |           bool                      |  True: Perform laser autofocus after moving (Typically used here if moving to destination plate to drop a worm) <br /> False: Do not perform laser autofocus
+|success      |            bool                     |   True: successful execution <br /> False: error occured or execution failed
 
 ## Mid-level scripts
 
