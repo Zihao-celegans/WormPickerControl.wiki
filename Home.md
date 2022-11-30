@@ -33,4 +33,4 @@ In 2018, Christopher Fang-Yen (C.F.-Y.) and Anthony D. Fouad (A.D.F.) brought up
 
 From now on, we continue developing and improving...
 
-Building a robot is never easy. We thanks our brilliant team for making it happen!
+Building a robot is never easy. We thanks our brilliant team for making this happen!
