@@ -11,7 +11,14 @@ Contains Python source code for image analysis, majority of which adopts machine
 
 # WormPickerLib
 ## Low-level scripts
-
+### AutoFocus
+#### success = WormPicker.AutoFocus()
+Perform autofocusing on a plate (assuming the gantry is right above the spot the user want to focus onto)
+| Parameters | Type | Description |
+| ----------- | ----------- | ----------- |
+| N.A.      | N.A. |N.A.|
+| success | bool |True: successful execution <br /> False: error occured or execution failed|
+### CalibOx
 ## Mid-level scripts
 
 ## High-level scripts
