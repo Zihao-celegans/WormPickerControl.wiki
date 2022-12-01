@@ -190,5 +190,16 @@ Perform genetic cross between two strains. Pick worms matching specified phenoty
 |idx_inter     |         PlateIndex object        |   (row and col) of intermediate picking plate
 |success       |          bool                    |   True: successful execution <br /> False: error occurred or execution failed
 
+### ScreenPlates
+```python
+success = WormPicker.ScreenPlates(num_plate, num_wpp, rows)
+```
+Inspect phenotypes of a certain amount of worms over a set of plates. The screen assumes no specific phenotype want to screen for, and will check all the attributes, i.e., want_spec_phenotype = False and check_sex, check_GFP, check_RFP, check_morph, check_stage are all True referring to [ScreenOnePlate]()
 
+| Parameters  | Type        | Description |
+| ----------- | ----------- | ----------- |
+|num_plate    |           int             |            total number of plates that need to be screened
+|num_wpp      |           int             |            number of worms per plate (wpp) to screen
+|rows         |           list of int     |            rows containing plates to screen. The script will start screening at the lowest number row and work in ascending order. You can specify up to 8 rows that contain plates to screen. If you specify a row for screening the script will assume EVERY location in that row contains a plate to screen.
+|success      |           bool            |            True: successful execution <br /> False: error occurred or execution failed
 
