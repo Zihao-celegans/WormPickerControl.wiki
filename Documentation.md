@@ -153,6 +153,30 @@ Transfer multiple (N) worms matching specified phenotypes from one source plate 
 |Phenotype    |           Phenotype object        |    desired phenotype of worms to be transferred
 |strain       |           string                  |    the strain of worms to be transferred
 |genNum       |           int                     |    the generation number of worms in the destination plate
-|success       |           bool                   |    True: successful execution <br /> False: error occured or execution failed
+|success      |           bool                    |    True: successful execution <br /> False: error occured or execution failed
+
+### ScreenOnePlate
+```python
+success = WormPicker.ScreenOnePlate(idx_plate, num_worm, want_spec_phenotype = False, 
+                                    phenotype = Phenotype.Phenotype(), thresh = -1,
+                                    check_sex = False, check_GFP = False, check_RFP = False, check_morph = False, check_stage = False)
+```
+Inspect phenotypes of a certain amount of worms over a single plate.
+| Parameters  | Type        | Description |
+| ----------- | ----------- | ----------- |
+|idx_plate    |              PlateIndex object      |     (row and col) of the plate to be screened
+|num_worm     |              int                    |     number of worms want to screen
+|want_spec_phenotype    |    bool                   |     is there any specific phenotype want to screen for <br /> Ture: get a percentage for the wanted phenotype out of the total number of worms screened can quit when this plate contains a too-low percentage of the phenotypes you wanted, to save time.
+<br /> False: check phenotypes of interest until reaching the number of worms the user requested. Users can get a distribution of different phenotypes.
+|phenotype    |              Phenotype object       |     phenotype wanted, ONLY applicable when want_spec_phenotype is True
+|thresh       |              float                  |     percentage threshold above which the screen can quit, ONLY applicable when want_spec_phenotype is True
+|check_sex    |              bool                   |     whether check sex, ONLY applicable when want_spec_phenotype is False
+|check_GFP    |              bool                   |     whether check GFP, ONLY applicable when want_spec_phenotype is False
+|check_RFP    |              bool                   |     whether check RFP, ONLY applicable when want_spec_phenotype is False
+|check_morph  |              bool                   |     whether check morphology, ONLY applicable when want_spec_phenotype is False
+|check_stage  |              bool                   |     whether check developmental stage, ONLY applicable when want_spec_phenotype is False
+|success      |              bool                   |     True: successful execution <br /> False: error occurred or execution failed
+
+
 
 ## High-level scripts
