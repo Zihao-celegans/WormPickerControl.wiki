@@ -166,8 +166,7 @@ Inspect phenotypes of a certain amount of worms over a single plate.
 | ----------- | ----------- | ----------- |
 |idx_plate    |              PlateIndex object      |     (row and col) of the plate to be screened
 |num_worm     |              int                    |     number of worms want to screen
-|want_spec_phenotype    |    bool                   |     is there any specific phenotype want to screen for <br /> Ture: get a percentage for the wanted phenotype out of the total number of worms screened can quit when this plate contains a too-low percentage of the phenotypes you wanted, to save time.
-<br /> False: check phenotypes of interest until reaching the number of worms the user requested. Users can get a distribution of different phenotypes.
+|want_spec_phenotype    |    bool                   |     is there any specific phenotype want to screen for <br /> Ture: get a percentage for the wanted phenotype out of the total number of worms screened can quit when this plate contains a too-low percentage of the phenotypes you wanted, to save time. <br /> False: check phenotypes of interest until reaching the number of worms the user requested. Users can get a distribution of different phenotypes.
 |phenotype    |              Phenotype object       |     phenotype wanted, ONLY applicable when want_spec_phenotype is True
 |thresh       |              float                  |     percentage threshold above which the screen can quit, ONLY applicable when want_spec_phenotype is True
 |check_sex    |              bool                   |     whether check sex, ONLY applicable when want_spec_phenotype is False
