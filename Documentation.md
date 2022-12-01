@@ -194,12 +194,25 @@ Perform genetic cross between two strains. Pick worms matching specified phenoty
 ```python
 success = WormPicker.ScreenPlates(num_plate, num_wpp, rows)
 ```
-Inspect phenotypes of a certain amount of worms over a set of plates. The screen assumes no specific phenotype want to screen for, and will check all the attributes, i.e., want_spec_phenotype = False and check_sex, check_GFP, check_RFP, check_morph, check_stage are all True referring to [ScreenOnePlate]()
+Inspect phenotypes of a certain amount of worms over a set of plates. The screen assumes no specific phenotype want to screen for, and will check all the attributes, i.e., want_spec_phenotype = False and check_sex, check_GFP, check_RFP, check_morph, check_stage are all True referring to [ScreenOnePlate](https://github.com/Zihao-celegans/WormPickerControl/wiki/Documentation#screenoneplate)
 
 | Parameters  | Type        | Description |
 | ----------- | ----------- | ----------- |
 |num_plate    |           int             |            total number of plates that need to be screened
 |num_wpp      |           int             |            number of worms per plate (wpp) to screen
-|rows         |           list of int     |            rows containing plates to screen. The script will start screening at the lowest number row and work in ascending order. You can specify up to 8 rows that contain plates to screen. If you specify a row for screening the script will assume EVERY location in that row contains a plate to screen.
+|rows         |           list of int     |            rows containing plates to screen. The script will start screening at the lowest-number row and work in ascending order. You can specify up to 8 rows that contain plates to screen. If you specify a row for screening the script will assume EVERY location in that row contains a plate to screen.
 |success      |           bool            |            True: successful execution <br /> False: error occurred or execution failed
 
+### SingleWorms
+```python
+success = WormPicker.SingleWorms(idx_src, idx_inter, num_worm, rows_dest)
+```
+Picks worms matching a specified phenotype from a single source plate onto individual destination plates. A single worm per plate. You can specify up to 7 rows into which you will single worms. If you specify a row for singling the script will assume ALL plates in that row (other than the source or intermediate plates) are valid plates to pick the worm to.
+
+| Parameters  | Type        | Description |
+| ----------- | ----------- | ----------- |
+|idx_src      |           PlateIndex object       |    (row and col) of source plate
+|idx_inter    |           PlateIndex object       |    (row and col) of intermediate picking plate
+|num_worm     |           int                     |    number of worms to single
+|rows_dest    |           list of int             |    rows of plates to single worms into. The script will start singling to the lowest-number row, and will work in ascending order.
+|Return       |           bool                    |    True: successful execution <br /> False: error occurred or execution failed
