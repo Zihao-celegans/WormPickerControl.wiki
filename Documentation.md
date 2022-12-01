@@ -136,8 +136,23 @@ Perform a single dropping action on the agar surface.
 |restore_height_after   | bool            |            Restore height after - i.e. don't learn touch height from this picking operation
 |center_during_pick     | bool            |            Do centering during the pick
 |picking_mode           | int             |            The picking mode <br /> - 0: AUTO = automatically find a place to drop <br /> - 1: MANUAL = user clicks on a spot for dropping
-|success                |  bool           |            True: successful execution <br /> False: error occured or execution failed
+|success                |  bool           |            True: successful execution <br /> False: error occurred or execution failed
                                         
 ## Mid-level scripts
+### PickNWorms
+```python
+success = WormPicker.PickNWorms(idx_src, idx_dest, idx_inter, num_worm, Phenotype, strain, genNum)
+```
+Transfer multiple (N) worms matching specified phenotypes from one source plate to one destination plate.
+| Parameters  | Type        | Description |
+| ----------- | ----------- | ----------- |
+|idx_src      |           PlateIndex object       |    (row and col) of source plate
+|idx_dest     |           PlateIndex object       |    (row and col) of destination plate
+|idx_inter    |           PlateIndex object       |    (row and col) of intermediate picking plate
+|num_worm     |           int                     |    number of worms to transfer from source to destination
+|Phenotype    |           Phenotype object        |    desired phenotype of worms to be transferred
+|strain       |           string                  |    the strain of worms to be transferred
+|genNum       |           int                     |    the generation number of worms in the destination plate
+|success       |           bool                   |    True: successful execution <br /> False: error occured or execution failed
 
 ## High-level scripts
