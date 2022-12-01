@@ -176,6 +176,19 @@ Inspect phenotypes of a certain amount of worms over a single plate.
 |check_stage  |              bool                   |     whether check developmental stage, ONLY applicable when want_spec_phenotype is False
 |success      |              bool                   |     True: successful execution <br /> False: error occurred or execution failed
 
-
-
 ## High-level scripts
+### CrossStrains
+```python
+success = WormPicker.CrossStrains(idx_strain_1, idx_strain_2, idx_dest, idx_inter)
+```
+Perform genetic cross between two strains. Pick worms matching specified phenotypes from two source plates into a destination plate.
+| Parameters  | Type        | Description |
+| ----------- | ----------- | ----------- |
+|idx_strain_1  |           PlateIndex object      |   (row and col) of first source plate/strain
+|idx_strain_2  |         PlateIndex object        |   (row and col) of second source plate/strain
+|idx_dest      |         PlateIndex object        |   (row and col) of destination plate
+|idx_inter     |         PlateIndex object        |   (row and col) of intermediate picking plate
+|success       |          bool                    |   True: successful execution <br /> False: error occurred or execution failed
+
+
+
