@@ -72,7 +72,8 @@ Perform sterilization to pick by sending an electric current
 
 ### MoveToPlate
 ```python
-success = MoveToPlate(idx_plate, directly = True, steril = False, rand_offset = False, pick_out_FOV = False, manage_lid = False, focus = False)
+success = MoveToPlate(idx_plate, directly = True, steril = False, rand_offset = False, 
+                      pick_out_FOV = False, manage_lid = False, focus = False)
 ```
 Move the gantry/camera above a plate at a specified row and column
 | Parameters | Type | Description |
@@ -102,8 +103,41 @@ Attempt to phenotype any worms in the high mag image and check them against the 
 |num_gfp_spots |          int             |           Number of GFP spots expected on a single worm (only needed if searching for GFP worms)|
 |num_rfp_spots |          int             |           Number of RFP spots expected on a single worm (only needed if searching for RFP worms)|
 |success       |           bool           |             True: successful execution <br /> False: error occurred or execution failed
-                                                          
 
+
+### SpeedPick
+```python
+success = WormPicker.SpeedPick(dig_amount = 5, sweep_amount = 15, pause_time = 0.0, 
+                               restore_height_after = False, center_during_pick = True, picking_mode = 0)
+```
+Perform a single picking action on the agar surface.
+
+| Parameters  | Type        | Description |
+| ----------- | ----------- | ----------- |
+|dig_amount   |           int             |            Dig amount, dxl units
+|sweep_amount |           int             |            Sweep amount, dxl units
+|pause_time   |           float           |            Pause time (seconds)
+|restore_height_after    | bool           |            Restore height after - i.e. don't learn touch height from this picking operation
+|center_during_pick      | bool           |            Do centering during the pick
+|picking_mode            | int            |            The picking mode <br /> - 0: AUTO = automatically find worm before picking <br /> - 1: MANUAL = user clicks on worm before picking
+|success                 | bool           |            True: successful execution <br /> False: error occurred or execution failed
+
+### SpeedDrop
+```python
+success = WormPicker.SpeedDrop(dig_amount = 3, sweep_amount = -18, pause_time = 2.0, 
+                               restore_height_after = False, center_during_pick = False, picking_mode = 0)
+```
+Perform a single dropping action on the agar surface.
+| Parameters  | Type        | Description |
+| ----------- | ----------- | ----------- |
+|dig_amount   |           int             |            Dig amount, dxl units
+|sweep_amount |           int             |            Sweep amount, dxl units
+|pause_time   |           float           |            Pause time (seconds)
+|restore_height_after   | bool            |            Restore height after - i.e. don't learn touch height from this picking operation
+|center_during_pick     | bool            |            Do centering during the pick
+|picking_mode           | int             |            The picking mode <br /> - 0: AUTO = automatically find a place to drop <br /> - 1: MANUAL = user clicks on a spot for dropping
+|success                |  bool           |            True: successful execution <br /> False: error occured or execution failed
+                                        
 ## Mid-level scripts
 
 ## High-level scripts
