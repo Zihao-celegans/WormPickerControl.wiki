@@ -1,4 +1,5 @@
-# [Release](https://github.com/Zihao-celegans/WormPickerControl/releases)
+# [Releases](https://github.com/Zihao-celegans/WormPickerControl/releases)
+The source code and other files necessary for [WormPickerControl](https://github.com/Zihao-celegans/WormPickerControl/wiki#wormpickercontrol) execution can be downloaded [here](https://github.com/Zihao-celegans/WormPickerControl/releases). 
 
 ## Source code
 -[WormPicker](https://github.com/Zihao-celegans/WormPickerControl/tree/main/WormPicker)
