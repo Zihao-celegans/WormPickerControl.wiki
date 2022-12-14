@@ -1,12 +1,28 @@
-# Repository Description
-## [WormPicker](https://github.com/Zihao-celegans/WormPickerControl/tree/main/WormPicker)
-Contains C++ source code for controlling WormPicker hardware for task implementation
+# [Release](https://github.com/Zihao-celegans/WormPickerControl/releases)
 
-## [WormPickerPythonWrapper](https://github.com/Zihao-celegans/WormPickerControl/tree/main/WormPickerPythonWrapper)
-Contains Python source code for running the WormPickerControl API, through which C++ source code in WormPicker can be called
+## Source code
+-[WormPicker](https://github.com/Zihao-celegans/WormPickerControl/tree/main/WormPicker)
 
-## [ActivityAnalyzer](https://github.com/Zihao-celegans/WormPickerControl/tree/main/ActivityAnalyzer)
-Contains Python source code for image analysis, the majority of which adopts machine learning
+C++ source code for controlling WormPicker hardware for task implementation
+
+-[WormPickerPythonWrapper](https://github.com/Zihao-celegans/WormPickerControl/tree/main/WormPickerPythonWrapper)
+
+Python source code for running the WormPickerControl API, through which C++ source code in [WormPicker](https://github.com/Zihao-celegans/WormPickerControl/tree/main/WormPicker) can be called
+
+-[ActivityAnalyzer](https://github.com/Zihao-celegans/WormPickerControl/tree/main/ActivityAnalyzer)
+
+Python source code for image analysis, the majority of which adopts machine learning
+
+## .pth and .onnx
+Network (PTH/ONNX) files for the machine-learning algorithms used by WormPickerControl
+
+## WormPickerLib.exe
+WormPickerLib compiled as an executable (EXE) file
+
+## Config.json
+Configuration (JSON) file for WormPickerControl execution
+
+
 
 
 # WormPickerLib
