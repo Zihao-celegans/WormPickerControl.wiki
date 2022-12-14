@@ -19,7 +19,7 @@ Network (PTH/ONNX) files for the machine-learning algorithms used by [WormPicker
 ## WormPickerLib.exe
 [WormPickerLib](https://github.com/Zihao-celegans/WormPickerControl/wiki#wormpickerlib) compiled as an executable (EXE) file
 
-## Config.json
+## config.json
 Configuration (JSON) file for [WormPickerControl](https://github.com/Zihao-celegans/WormPickerControl/wiki#wormpickercontrol) execution
 
 
