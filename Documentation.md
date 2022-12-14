@@ -17,7 +17,7 @@ Python source code for image analysis, the majority of which adopts machine lear
 Network (PTH/ONNX) files for the machine-learning algorithms used by [WormPickerControl](https://github.com/Zihao-celegans/WormPickerControl/wiki#wormpickercontrol)
 
 ## WormPickerLib.exe
-WormPickerLib compiled as an executable (EXE) file
+[WormPickerLib](https://github.com/Zihao-celegans/WormPickerControl/wiki#wormpickerlib) compiled as an executable (EXE) file
 
 ## Config.json
 Configuration (JSON) file for [WormPickerControl](https://github.com/Zihao-celegans/WormPickerControl/wiki#wormpickercontrol) execution
