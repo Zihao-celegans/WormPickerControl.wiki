@@ -14,6 +14,10 @@ Python source code for running the WormPickerControl API, through which C++ sour
 
 Python source code for image analysis, the majority of which adopts machine learning
 
+-[Gene_Map_Post_Proc_Script](https://github.com/Zihao-celegans/WormPickerControl/tree/main/Gene_Map_Post_Proc_Script)
+
+MatLab data processing scripts for the genetic mapping experiment (Supplementary Fig. 13) presented in the [WormPicker paper](https://www.biorxiv.org/content/10.1101/2022.11.18.517134v1.abstract).
+
 ## .pth and .onnx
 Network (PTH/ONNX) files for the machine-learning algorithms used by [WormPickerControl](https://github.com/Zihao-celegans/WormPickerControl/wiki#wormpickercontrol)
 
@@ -43,7 +47,7 @@ Perform autofocusing on a plate (assuming the gantry is right above the spot the
 ```python
 success = WormPicker.CalibOx(movement = 2, show_img = False)
 ```
-Measure how many pixel-shift in the low-mag image corresponding to one unit movement in OxCNC. The pixel-shift is assayed by template matching operation performed on images before and after OxCNC movement. Note: This script action assumes there has been a clear definite pattern, e.g. a micrometer calibration slide with clean white background, in the center of camera FOV already.
+Measure how many pixel-shift in the low-mag image correspond to one unit movement in OxCNC. The pixel-shift is assayed by template matching operation performed on images before and after OxCNC movement. Note: This script action assumes there has been a clear definite pattern, e.g. a micrometer calibration slide with clean white background, in the center of camera FOV already.
 | Parameters | Type | Description |
 | ----------- | ----------- | ----------- |
 | movement  | float |  OxCNC movement (in mm) for measuring pixel-shift |
