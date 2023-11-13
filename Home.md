@@ -1,6 +1,6 @@
 
 # WormPickerControl
-WormPickerControl is control system software for [WormPicker](https://www.biorxiv.org/content/10.1101/2022.11.18.517134v1). WormPickerControl is written in Python for the frontend and C++ for the backend. The frontend is an Application Programming Interface (API), enabling the user to write scripts for specifying tasks to be performed by WormPicker. The API initiates resources, generates scripts, manages a set of scripts, and sends the script commands to the C++ backend. The C++ backend is responsible for coordinating the system to execute specific tasks, e.g. image acquisition, image processing, hardware control etc.
+WormPickerControl is control system software for [WormPicker](https://academic.oup.com/pnasnexus/article/2/7/pgad197/7218344). WormPickerControl is written in Python for the frontend and C++ for the backend. The frontend is an Application Programming Interface (API), enabling the user to write scripts for specifying tasks to be performed by WormPicker. The API initiates resources, generates scripts, manages a set of scripts, and sends the script commands to the C++ backend. The C++ backend is responsible for coordinating the system to execute specific tasks, e.g. image acquisition, image processing, hardware control etc.
 
 WormPickerControl is hosted on Github, the repository can be viewed and cloned at https://github.com/Zihao-celegans/WormPickerControl. See [Quick Start](https://github.com/Zihao-celegans/WormPickerControl/wiki/Quick-Start) to run WormPickerControl on your computer.
 
@@ -13,4 +13,4 @@ The low-level scripts enable the system to execute individual basic actions, suc
 
 Details of WormPickerLib can be found in [Documentation](https://github.com/Zihao-celegans/WormPickerControl/wiki/Documentation#wormpickerlib).
 
-Example scripts for common *C. elegans* procedures described in the [literature](https://doi.org/10.1101/2022.11.18.517134) can be found in [Examples](https://github.com/Zihao-celegans/WormPickerControl/wiki/Examples).
+Example scripts for common *C. elegans* procedures described in the [literature](https://academic.oup.com/pnasnexus/article/2/7/pgad197/7218344) can be found in [Examples](https://github.com/Zihao-celegans/WormPickerControl/wiki/Examples).
